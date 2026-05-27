@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MiniLSPosedHook</string>
+    <string name="module_description">最简单的 Hook 示例</string>
+</resources>
